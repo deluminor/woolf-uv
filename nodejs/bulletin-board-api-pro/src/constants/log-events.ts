@@ -1,0 +1,16 @@
+export const LOG_EVENT = {
+  USER_REGISTERED: "user.registered",
+  USER_LOGGED_IN: "user.logged_in",
+  LOGIN_FAILED: "user.login_failed",
+  ANNOUNCEMENT_CREATED: "announcement.created",
+  ANNOUNCEMENT_UPDATED: "announcement.updated",
+  PHOTO_UPLOADED: "photo.uploaded",
+  PHOTO_UPLOAD_FAILED: "photo.upload_failed",
+  PHOTO_DELETED: "photo.deleted",
+  PHOTO_DELETE_FAILED: "photo.delete_failed",
+  PHOTO_DELETE_SKIPPED: "photo.delete_skipped",
+  TEMP_FILE_CLEANUP_FAILED: "upload.temp_cleanup_failed",
+  SERVER_STARTED: "server.started",
+  SERVER_STOPPING: "server.stopping",
+  UNHANDLED_ERROR: "request.unhandled_error",
+} as const;
