@@ -1,0 +1,13 @@
+node_modules
+# Keep environment variables out of version control
+.env
+.env.test
+
+/generated/prisma
+*.db
+*.db-journal
+
+.DS_Store
+*.log
+coverage/
+*.zip
